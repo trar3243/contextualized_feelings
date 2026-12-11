@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.partial
+/data/
+*.pt
+/results/
+/tests/
+
+/PIPELINE.txt
