@@ -1,0 +1,64 @@
+---
+title: "Polarity Association Linear Regression"
+author: "MS"
+date: "2026-12-01"
+output: word_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+# 1. Data
+
+```{r}
+#Load libraries
+library(tidyverse)
+
+#Load data
+pos_training <- read_csv('pos training.csv')
+pos_test <- read_csv('pos test.csv')
+neg_training <- read_csv('neg training.csv')
+neg_test <- read_csv('neg test.csv')
+
+#Load relevant data
+#File of test sets against the positive training set
+pos_file <- read.csv('pos_file.csv')
+#Test sets against the negative training set
+neg_file <- read.csv('neg_file.csv')
+
+#Read/validate
+head(pos_file)
+head(neg_file)
+
+
+```
+
+# 2. Data Visualization
+
+
+```{r}
+#Scatterplot of cos_dist_pos vs. cos_dist_neg
+
+
+
+```
+# 3. Linear Regression Models
+
+
+```{r}
+#For test against positive training
+pos_model <- lm(cos_dist_pos ~ in_pos_training, data = pos_file)
+summary(pos_model)
+
+
+```
+```{r}
+#For test against negative training
+neg_model <- lm(cos_dist_neg ~ in_neg_training, data = neg_file)
+summary(neg_model)
+
+
+```
